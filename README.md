@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions)
-- Live Site URL: [Live Demo on Vercel](https://personal-portfolio-dev-93.vercel.app)
+- Solution URL: [Frontend Mentor Solution](https://rubi-cyber313.github.io/Article-preview-component))
+- Live Site URL: [Live Demo](https://rubi-cyber313.github.io/Article-preview-component/))
 
 ## My process
 
@@ -120,4 +120,4 @@ I used AI tools (Gemini and GitHub Copilot) during this project as a learning gu
 ## Author
 
 - Website - [Rubi](https://personal-portfolio-dev-93.vercel.app)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+- Frontend Mentor - [rubi-cyber313](https://www.frontendmentor.io/profile/rubi-cyber313))
