@@ -27,11 +27,12 @@ Users should be able to:
 
 ### Screenshot
 
-![Article preview component screenshot][(images/Article preview.png)]
+![Article preview component screenshot](images/screenshot.png)
+
 ### Links
 
-- Solution URL: [Github Repository]((https://github.com/rubi-cyber313/Article-preview-component))
-- Live Site URL: [Live Demo]((https://rubi-cyber313.github.io/Article-preview-component/))
+- Solution URL: [GitHub Repository](https://github.com/rubi-cyber313/Article-preview-component)
+- Live Site URL: [Live Demo](https://rubi-cyber313.github.io/Article-preview-component/)
 
 ## My process
 
@@ -119,4 +120,4 @@ I used AI tools (Gemini and GitHub Copilot) during this project as a learning gu
 ## Author
 
 - Website - [Rubi](https://personal-portfolio-dev-93.vercel.app)
-- Frontend Mentor - [rubi-cyber313](https://www.frontendmentor.io/profile/rubi-cyber313))
+- GitHub - [@rubi-cyber313](https://github.com/rubi-cyber313)
