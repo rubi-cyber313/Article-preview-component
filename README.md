@@ -27,8 +27,7 @@ Users should be able to:
 
 ### Screenshot
 
-![Article preview component screenshot](images/Article preview.png)
-
+![Article preview component screenshot][(images/Article preview.png)]
 ### Links
 
 - Solution URL: [Github Repository]((https://github.com/rubi-cyber313/Article-preview-component))
