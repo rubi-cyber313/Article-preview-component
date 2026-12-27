@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](https://rubi-cyber313.github.io/Article-preview-component))
-- Live Site URL: [Live Demo](https://rubi-cyber313.github.io/Article-preview-component/))
+- Solution URL: [Github Repository]((https://github.com/rubi-cyber313/Article-preview-component))
+- Live Site URL: [Live Demo]((https://rubi-cyber313.github.io/Article-preview-component/))
 
 ## My process
 
