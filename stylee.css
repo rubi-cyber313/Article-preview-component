@@ -1,0 +1,238 @@
+:root {
+    --verydarkgrayisblue: hsl(217, 19%, 35%);
+    --desaturateddarkblue: hsl(214, 17%, 51%);
+    --grayishblue: hsl(212, 23%, 69%);
+    --lightgrayishblue: hsl(210, 46%, 95%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: clamp(1.5rem, 5vh, 3.75rem) 0;
+    font-family: "Manrope", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--lightgrayishblue);
+}
+
+main {
+    width: 100%;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.card {
+    display: flex;
+    width: min(calc(100% - 3rem), 20.4375rem);
+    max-width: 20.4375rem;
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    overflow: hidden;
+    margin: 0 auto;
+    border-radius: 0.625rem;
+    background-color: #fff;
+    box-shadow: 0 1.5rem 2.5rem rgba(72, 85, 106, 0.12);
+}
+
+.card>img {
+    width: 100%;
+    height: 12.5rem;
+    object-fit: cover;
+    object-position: left 35%;
+}
+
+.card-content {
+    width: 100%;
+    padding: clamp(1.5rem, 8vw, 2rem) clamp(1.5rem, 8vw, 2rem) 1.25rem;
+}
+
+.card-content h1 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--verydarkgrayisblue);
+    font-weight: 700;
+}
+
+.card-content>p {
+    margin: 1rem 0 0;
+    font-size: 0.8125rem;
+    color: var(--desaturateddarkblue);
+    line-height: 1.54;
+    font-weight: 500;
+    max-width: 16rem;
+}
+
+.author {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 2.5rem;
+    margin-top: 2rem;
+}
+
+.author-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+.author-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.author-info p {
+    margin: 0;
+    font-size: 0.8125rem;
+    line-height: 1.15;
+    color: var(--verydarkgrayisblue);
+    font-weight: 700;
+}
+
+.author-info time {
+    color: var(--grayishblue);
+    font-size: 0.8125rem;
+    line-height: 1.15;
+}
+
+.share-button {
+    margin-left: auto;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 0;
+    background-color: var(--lightgrayishblue);
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    position: relative;
+    z-index: 3;
+}
+
+.share-button:hover {
+    background-color: var(--grayishblue);
+}
+
+.share-button img {
+    width: 0.9375rem;
+    height: 0.8125rem;
+}
+
+.share-panel:not([hidden]) {
+    position: absolute;
+    z-index: 2;
+    left: -2rem;
+    right: -2rem;
+    bottom: -1.25rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 2rem;
+    border-radius: 0 0 0.625rem 0.625rem;
+    background-color: var(--verydarkgrayisblue);
+}
+
+.share-panel span {
+    margin-right: 0.3125rem;
+    color: var(--grayishblue);
+    font-size: 0.8125rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+
+.share-panel a {
+    display: grid;
+    place-items: center;
+}
+
+.share-panel a img {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+@media (min-width: 48rem) {
+    .card {
+        flex-direction: row;
+        width: calc(100% - 4rem);
+        max-width: 45.625rem;
+        min-height: 17.5rem;
+        overflow: visible;
+    }
+
+    .card>img {
+        flex: 0 0 39.04%;
+        width: 39.04%;
+        height: 18.5rem;
+        min-height: 0;
+        object-fit: cover;
+        object-position: 12% center;
+        border-radius: 0.625rem 0 0 0.625rem;
+    }
+
+    .card-content {
+        width: 60.96%;
+        padding: 2.25rem 2.5rem 1.75rem;
+        border-radius: 0 0.625rem 0.625rem 0;
+    }
+
+    .card-content h1 {
+        font-size: 1.25rem;
+        line-height: 1.25;
+        padding-bottom: 0.75rem;
+    }
+
+    .card-content>p {
+        margin-top: 0.875rem;
+        max-width: 23.5rem;
+        line-height: 1.55;
+    }
+
+    .author {
+        margin-top: 1.25rem;
+        flex-wrap: nowrap;
+    }
+
+    .author-info {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .author-info p,
+    .author-info time {
+        white-space: nowrap;
+    }
+
+    .share-button {
+        position: relative;
+        z-index: 3;
+    }
+
+    .share-panel:not([hidden]) {
+        left: auto;
+        right: -1.5rem;
+        bottom: 3.25rem;
+        width: 15.5rem;
+        height: 3.4375rem;
+        justify-content: center;
+        border-radius: 0.625rem;
+        padding: 0 2.25rem;
+        box-shadow: 0 0.625rem 0.625rem rgba(72, 85, 106, 0.2);
+    }
+}
